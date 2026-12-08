@@ -1,0 +1,81 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.hms_victoria",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 16,
+        "visible_bounds_height": 8,
+        "visible_bounds_offset": [0, 3, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "hull",
+          "parent": "root",
+          "pivot": [0, 1, 0],
+          "cubes": [
+            {"origin": [-4, 0, -10], "size": [8, 3, 20], "uv": [0, 0]},
+            {"origin": [-3, 0, -12], "size": [6, 2, 2], "uv": [0, 3], "rotation": [0, 0, 0], "pivot": [0, 0, 0]},
+            {"origin": [-3, 0, 10], "size": [6, 2, 2], "uv": [0, 8]}
+          ]
+        },
+        {
+          "name": "superstructure",
+          "parent": "hull",
+          "pivot": [0, 4, 0],
+          "cubes": [
+            {"origin": [-2, 3, -6], "size": [4, 2, 10], "uv": [0, 13]},
+            {"origin": [-1, 5, -5], "size": [2, 1, 4], "uv": [0, 26]}
+          ]
+        },
+        {
+          "name": "funnels",
+          "parent": "superstructure",
+          "pivot": [0, 6, 0],
+          "cubes": [
+            {"origin": [-1, 5, -2], "size": [2, 5, 2], "uv": [0, 32]},
+            {"origin": [-1, 5, 2], "size": [2, 5, 2], "uv": [0, 39]}
+          ]
+        },
+        {
+          "name": "barbette_forward",
+          "parent": "hull",
+          "pivot": [0, 4, -8],
+          "cubes": [
+            {"origin": [-2, 3, -10], "size": [4, 3, 3], "uv": [0, 46]}
+          ]
+        },
+        {
+          "name": "turret_forward",
+          "parent": "barbette_forward",
+          "pivot": [0, 6, -8.5],
+          "cubes": [
+            {"origin": [-1.5, 6, -10], "size": [3, 1.5, 3], "uv": [0, 52]}
+          ]
+        },
+        {
+          "name": "barbette_aft",
+          "parent": "hull",
+          "pivot": [0, 4, 7],
+          "cubes": [
+            {"origin": [-2, 3, 6], "size": [4, 3, 3], "uv": [0, 58]}
+          ]
+        },
+        {
+          "name": "turret_aft",
+          "parent": "barbette_aft",
+          "pivot": [0, 6, 7.5],
+          "cubes": [
+            {"origin": [-1.5, 6, 6], "size": [3, 1.5, 3], "uv": [0, 52]}
+          ]
+        }
+      ]
+    }
+  ]
+}

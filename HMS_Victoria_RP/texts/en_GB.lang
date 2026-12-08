@@ -1,0 +1,7 @@
+{
+  "language.name": "English",
+  "language.region": "United Kingdom",
+  "language.code": "en_GB",
+  "item.spawn_egg.entity.hmsvictoria:hms_victoria.name": "HMS Victoria Spawn Egg",
+  "entity.hmsvictoria:hms_victoria.name": "HMS Victoria"
+}

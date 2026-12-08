@@ -1,0 +1,93 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "hmsvictoria:hms_victoria",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "scripts": {
+        "animate": ["look_at_target"]
+      },
+      "animations": {
+        "look_at_target": "animation.hms_victoria.look_at_target"
+      }
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:type_family": {
+        "family": ["hms_victoria", "battleship", "inanimate"]
+      },
+      "minecraft:collision_box": {
+        "width": 12.0,
+        "height": 6.0
+      },
+      "minecraft:health": {
+        "value": 1501,
+        "max": 1501
+      },
+      "minecraft:movement": {
+        "value": 0.15
+      },
+      "minecraft:navigation.generic": {
+        "is_avoiding_water": false,
+        "can_path_over_water": true,
+        "can_sink": false,
+        "avoid_water": false,
+        "avoid_damage_types": ["lava"],
+        "avoid_sun": false
+      },
+      "minecraft:buoyant": {
+        "base buoyancy": 1.0,
+        "apply_gravity": true,
+        "liquid_blocks": ["water", "flowing_water"]
+      },
+      "minecraft:breathable": {
+        "breathes_water": true,
+        "breathes_air": true
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          },
+          {
+            "cause": "drowning",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": false
+      },
+      "minecraft:leashable": {
+        "prescribed_movement": false
+      },
+      "minecraft:scale": {
+        "value": 1.0
+      },
+      "minecraft:nameable": {},
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 6,
+        "speed_multiplier": 0.8
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 32.0
+      }
+    },
+    "events": {}
+  }
+}
